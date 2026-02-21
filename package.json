@@ -1,0 +1,29 @@
+{
+  "name": "hidani-tech",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server:build": "tsc",
+    "server:build:watch": "tsc --watch",
+    "server:dev": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/p-limit": "^2.2.0",
+    "@types/pdfjs-dist": "^2.10.378",
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "googleapis": "^171.4.0",
+    "ollama": "^0.6.3",
+    "p-limit": "^7.3.0",
+    "pdfjs-dist": "^3.11.174",
+    "tesseract.js": "^7.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
